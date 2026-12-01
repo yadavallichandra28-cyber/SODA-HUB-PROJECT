@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ff6b35">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Soda Hub">
+<title>Soda Hub 🥤</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="logo">🥤</div>
+  <h1>Soda Hub</h1>
+  <p>✨ Fresh Sips, Happy Trips ✨</p>
+</header>
+
+<div class="cart-bar" id="cartBar">
+  <span>🛒 Your Order <b id="cartCount">0 items</b></span>
+  <button id="openCart">View Cart →</button>
+</div>
+
+<main>
+  <section>
+    <h2>Our Menu 🍹</h2>
+    <div class="menu" id="menu"></div>
+  </section>
+
+  <section>
+    <h2>Customer Reviews ⭐</h2>
+    <div class="rating-summary">
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+      <div class="avg" id="avgRating">4.8</div>
+      <div class="count" id="reviewCount">(5 reviews)</div>
+    </div>
+    <div id="reviewList"></div>
+
+    <div class="review-form">
+      <h3>✍️ Write a Review</h3>
+      <label for="reviewDrink">Select Drink</label>
+      <select id="reviewDrink"></select>
+      <label>Rating:</label>
+      <div class="star-input" id="starInput"></div>
+      <input type="text" id="reviewName" placeholder="Your name" maxlength="30">
+      <textarea id="reviewText" placeholder="Your review (optional)" maxlength="200"></textarea>
+      <button class="primary" id="postReview">🎉 Post Review</button>
+    </div>
+  </section>
+
+  <section>
+    <h2>📍 Find Us</h2>
+    <a class="call-btn" href="tel:8977496902">📞 Call Us +91 89774 96902</a>
+    <div class="info-grid">
+      <div class="info"><span>📌</span><b>Location</b><p>Sadhu Peta, Gudur</p></div>
+      <div class="info"><span>🕐</span><b>Open Hours</b><p>9 AM – 10 PM</p></div>
+    </div>
+  </section>
+
+  <section class="qr-section">
+    <h2>📲 Scan to See Our Menu &amp; Contact</h2>
+    <div id="qrcode"></div>
+    <button class="primary" id="downloadQR">⬇️ Download QR Code</button>
+  </section>
+</main>
+
+<footer>Made with ❤️ by <b>Soda Hub</b> | Sadhu Peta, Gudur | All prices incl. taxes</footer>
+
+<!-- Cart drawer -->
+<div class="drawer" id="drawer">
+  <div class="drawer-head">
+    <h3>🧾 Your Order</h3>
+    <button id="closeCart" aria-label="Close">✕</button>
+  </div>
+  <div id="cartItems"></div>
+  <div class="total-row">Total: <b id="cartTotal">₹0</b></div>
+  <input type="text" id="custName" placeholder="Your name">
+  <button class="primary" id="sendWhatsApp">Send order on WhatsApp</button>
+  <button class="ghost" id="clearCart">Clear cart</button>
+</div>
+<div class="toast" id="toast">✅ Added to cart!</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="script.js" defer></script>
+</body>
+</html>
